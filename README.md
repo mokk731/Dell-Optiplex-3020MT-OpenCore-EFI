@@ -50,9 +50,7 @@ Networking : Generic Intel PCIE NIC (7265) ----tbwcjw
 
 iMac14,3 i5-4570S@2.9G, 4C4T ,HD Graphics 4600
 
-intel 4代 Haswell 核心，Mac最高只支持到 macOS BigSur 11 .
-
-不要升级Big Sur系统,Big Sur系统对M1开始适配，对intel不友好.
+intel 4代 Haswell 核心，Mac最高只支持到 macOS Monterey 12 .
 
 macOS Catalina 10.15 够用了。
 
