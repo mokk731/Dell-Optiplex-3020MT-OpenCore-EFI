@@ -118,6 +118,25 @@ v1.0.1项目
     5, 不管BIOS的 CFG Lock 是否已解锁， 都可以正常引导。
     
     6,  MLB，SystemSerialNumber，SystemUUID 三码空白.
+
+
+v1.0.2项目
+
+    1, 基于OpenCore 0.9.3
+
+    2, 增加了RTL8111网卡驱动，
+
+    3, 改动Realtek ALC280 声卡驱动,alcid=11(16进制)
+
+    4, tbwcjw 原EFI支持 Intel PCIE NIC 7265 ，给与保留。
+
+    5, 不管BIOS的 CFG Lock 是否已解锁， 都可以正常引导。
+
+    6, MLB，SystemSerialNumber，SystemUUID 三码空白.
+
+    7, 给 P4600 仿冒 HD4600,,,,DeviceProperties --PciRoot(0x0)/Pci(0x2,0x0) ,, AAPL,ig-platform-id：填入 07002216。 device-id：填入 12040000。
+
+    8, 将 SMBIOS 改为 iMac16,1
       
 
 
