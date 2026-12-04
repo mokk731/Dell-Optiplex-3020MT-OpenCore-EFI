@@ -36,7 +36,7 @@ CPU  :  E3-1225 V3
 
 主板 ：  Dell optiplex 3020mt 主板    H81  
 
-内存  ： DDR3 1333 2GX2  ------ 4GX2
+内存  ： DDR3 1333 2G X2  ------ 4G X2
 
 显卡 ：  核显HD P4600
 
@@ -50,7 +50,7 @@ bios ：  AMI uEFI
 
 Networking : Generic Intel PCIE NIC (7265) ----tbwcjw
 
-iMac14,3 i5-4570S@2.9G, 4C4T ,HD Graphics 4600
+SMBIOS : iMac14,3  ... i5-4570S@2.9G, 4C4T ,HD Graphics 4600
 
 intel 4代 Haswell 核心，Mac最高只支持到 macOS Monterey 12 .
 
@@ -117,7 +117,7 @@ v1.0.1项目
 
     5, 不管BIOS的 CFG Lock 是否已解锁， 都可以正常引导。
     
-    6,  MLB，SystemSerialNumber，SystemUUID 三码空白.
+    6,  MLB，SystemSerialNumber，SystemUUID 三码空白.  SMBIOS 为 iMac14,3
 
 
 v1.0.3项目
