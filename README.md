@@ -136,7 +136,7 @@ v1.0.3项目
 
     7, 给 P4600 仿冒 HD4600 , DeviceProperties--PciRoot(0x0)/Pci(0x2,0x0) ,   AAPL,ig-platform-id：填入 0600260A 。   device-id：填入 12040000 。
 
-    8, 将 SMBIOS 改为 iMac16,1
+    8, 将 SMBIOS 改为 iMac16,1....能正常引导安装 macOS 12 Monterey
       
 
 
