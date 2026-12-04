@@ -117,7 +117,8 @@ v1.0.1项目
 
     5, 不管BIOS的 CFG Lock 是否已解锁， 都可以正常引导。
     
-    6,  MLB，SystemSerialNumber，SystemUUID 三码空白.  SMBIOS 为 iMac14,3
+    6, MLB，SystemSerialNumber，SystemUUID 三码空白.  SMBIOS 为 iMac14,3
+       能正常引导安装 macOS Catalina 10.15
 
 
 v1.0.3项目
