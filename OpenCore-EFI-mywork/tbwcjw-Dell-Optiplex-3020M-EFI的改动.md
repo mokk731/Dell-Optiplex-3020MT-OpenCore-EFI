@@ -20,7 +20,7 @@
        或.DP--PciRoot---layout-id  11000000    (正式用)
 
    
-3，在 OCAuxiliaryTools 中给 P4600 仿冒 HD4600，   --202611
+3，在 OCAuxiliaryTools 中给 P4600 仿冒 HD4600，...   --202611
 
     核心是在 DeviceProperties --PciRoot(0x0)/Pci(0x2,0x0) 里为核显路径添加 device-id 和 AAPL,ig-platform-id 这两个键值
     AAPL,ig-platform-id：  填入 0600260A ,显存 1.5Gb   ,    这是 Haswell 桌面端用于显示输出的缓冲帧 ID。   
@@ -29,6 +29,6 @@
     device-id：          填入 12040000。                这是把设备 ID 伪装成 HD4600 的 ID（0x0412 倒序）。
 
 
-4，将 SMBIOS 改为 iMac16,1    --202611
+4，将 SMBIOS 改为 iMac16,1 ....安装 黑苹果macOS12  Monterey...   --202611
 
 
